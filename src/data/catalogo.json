@@ -1,0 +1,111 @@
+{
+  "filmes": [
+    {
+      "id": "filme-001",
+      "titulo": "Meu Filme Pessoal",
+      "ano": 2026,
+      "generos": ["Drama", "Familia"],
+      "sinopse": "Video pessoal de exemplo para testar reproducao no aplicativo.",
+      "capa": "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=900",
+      "arquivo": "https://drive.google.com/uc?export=download&id=ID_DO_ARQUIVO",
+      "duracao": "1h 30min",
+      "classificacao": "Livre"
+    },
+    {
+      "id": "filme-002",
+      "titulo": "Curta Autoral",
+      "ano": 2025,
+      "generos": ["Documental"],
+      "sinopse": "Curta autorizado usado como item mockado do catalogo.",
+      "capa": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=900",
+      "arquivo": "https://drive.google.com/file/d/ABC123/view?usp=sharing",
+      "duracao": "18min",
+      "classificacao": "Livre"
+    }
+  ],
+  "series": [
+    {
+      "id": "serie-001",
+      "titulo": "Minha Serie Pessoal",
+      "ano": 2026,
+      "generos": ["Documental"],
+      "sinopse": "Serie pessoal de exemplo com episodios cadastrados manualmente.",
+      "capa": "https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?w=900",
+      "temporadas": [
+        {
+          "numero": 1,
+          "episodios": [
+            {
+              "id": "serie-001-t01-e01",
+              "numero": 1,
+              "titulo": "Episodio 1",
+              "sinopse": "Primeiro episodio.",
+              "arquivo": "https://drive.google.com/uc?export=download&id=ID_DO_ARQUIVO",
+              "duracao": "25min"
+            },
+            {
+              "id": "serie-001-t01-e02",
+              "numero": 2,
+              "titulo": "Episodio 2",
+              "sinopse": "Segundo episodio.",
+              "arquivo": "https://drive.google.com/uc?export=download&id=ID_DO_ARQUIVO_2",
+              "duracao": "28min"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "mangas": [
+    {
+      "id": "manga-001",
+      "titulo": "Meu Manga Autoral",
+      "autor": "Autor Exemplo",
+      "generos": ["Aventura"],
+      "sinopse": "Manga autoral ou autorizado em PDF.",
+      "capa": "https://images.unsplash.com/photo-1612036782180-6f0b6cd846fe?w=900",
+      "modoLeitura": "direita-para-esquerda",
+      "capitulos": [
+        {
+          "id": "manga-001-cap-001",
+          "numero": 1,
+          "titulo": "Capitulo 1",
+          "formato": "pdf",
+          "arquivo": "https://drive.google.com/uc?export=download&id=ID_DO_ARQUIVO"
+        }
+      ]
+    }
+  ],
+  "hqs": [
+    {
+      "id": "hq-001",
+      "titulo": "Minha HQ Autoral",
+      "autor": "Autor Exemplo",
+      "editora": "Independente",
+      "generos": ["Acao"],
+      "sinopse": "HQ propria ou autorizada em PDF.",
+      "capa": "https://images.unsplash.com/photo-1608889476561-6242cfdbf622?w=900",
+      "edicoes": [
+        {
+          "id": "hq-001-ed-001",
+          "numero": 1,
+          "titulo": "Edicao 1",
+          "formato": "pdf",
+          "arquivo": "https://drive.google.com/uc?export=download&id=ID_DO_ARQUIVO"
+        }
+      ]
+    }
+  ],
+  "livros": [
+    {
+      "id": "livro-001",
+      "titulo": "Meu Livro",
+      "autor": "Autor Exemplo",
+      "generos": ["Tecnologia"],
+      "sinopse": "Livro proprio, publico ou autorizado em PDF.",
+      "capa": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=900",
+      "formato": "pdf",
+      "arquivo": "https://drive.google.com/uc?export=download&id=ID_DO_ARQUIVO"
+    }
+  ]
+}

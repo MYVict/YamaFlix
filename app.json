@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "YamaFlix Library",
+    "slug": "yamaflix-library",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "yamaflix",
+    "userInterfaceStyle": "dark",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": false
+    },
+    "android": {
+      "package": "com.yamanari.yamaflixlibrary",
+      "adaptiveIcon": {
+        "backgroundColor": "#0B0F14"
+      }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-screen-orientation"
+    ],
+    "experiments": {}
+  }
+}
